@@ -61,3 +61,7 @@ Edit `brain/types.md`. Each `## <type>` section with a `| Field | Type | Require
 ```sh
 python3 -I -m unittest discover -s tests
 ```
+
+## License
+
+MIT. See `LICENSE`.
