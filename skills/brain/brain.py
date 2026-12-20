@@ -454,15 +454,16 @@ class Brain:
         elif text[i:j + len(END)] != self.index_block():
             self.error(path, "index is out of date: run brain.py index")
 
-    def write_index(self):
+    def write_index(self, quiet=False):
         path, text, i, j = self._index_parts()
         if i < 0 or j < 0:
             sys.exit(f"{path}: missing the {START} and {END} markers")
         new = text[:i] + self.index_block() + text[j + len(END):]
         if new != text:
             path.write_text(new, encoding="utf-8")
-            print(f"{self._rel(path)} updated")
-        else:
+            if not quiet:
+                print(f"{self._rel(path)} updated")
+        elif not quiet:
             print(f"{self._rel(path)} already up to date")
 
     # ----- new note -----
@@ -501,7 +502,7 @@ def init(target):
             shutil.copyfile(TEMPLATES / f, root / f)
     b = Brain(root)
     b.load()
-    b.write_index()
+    b.write_index(quiet=True)
     print(f"brain created in {root}: describe what belongs in it in the Scope section of index.md")
 
 
