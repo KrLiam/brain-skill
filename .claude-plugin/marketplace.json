@@ -1,0 +1,11 @@
+{
+  "name": "brain-skill",
+  "owner": { "name": "KrLiam" },
+  "plugins": [
+    {
+      "name": "brain",
+      "source": "./",
+      "description": "A project brain: typed markdown notes and JSON collections in brain/, with a validator."
+    }
+  ]
+}
