@@ -2,5 +2,9 @@
   "name": "brain",
   "version": "0.1.0",
   "license": "MIT",
-  "description": "A project brain: typed markdown notes and JSON collections in brain/, with a validator, kept in git as memory across sessions."
+  "description": "A project brain: typed markdown notes and JSON collections in brain/, with a validator, kept in git as memory across sessions.",
+  "author": {
+    "name": "KrLiam"
+  },
+  "repository": "https://github.com/KrLiam/brain-skill"
 }

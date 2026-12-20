@@ -1,11 +1,17 @@
 {
   "name": "brain-skill",
-  "owner": { "name": "KrLiam" },
+  "owner": {
+    "name": "KrLiam"
+  },
+  "description": "The brain skill: a git-versioned project memory of typed markdown notes and JSON collections.",
   "plugins": [
     {
       "name": "brain",
       "source": "./",
-      "description": "A project brain: typed markdown notes and JSON collections in brain/, with a validator."
+      "description": "A project brain: typed markdown notes and JSON collections in brain/, with a validator.",
+      "author": {
+        "name": "KrLiam"
+      }
     }
   ]
 }
